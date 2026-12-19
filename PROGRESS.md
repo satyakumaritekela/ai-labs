@@ -9,11 +9,11 @@ Plan: Dec 17 – Feb 21. About 2 hrs on weekdays, 4 hrs on Saturday, light Sunda
   - [x] `notes/topics/python.md`: Python vs JavaScript table
   - [x] Dev environment: Codespaces config
   - [ ] Turn on Codespaces GPG verification for `ai-labs`
-  - [ ] Read tutorial ch. 3–4 and type every example
+  - [x] Read tutorial ch. 3–4 and type every example
   - [ ] Solve `python-basics/day01.py` until all checks pass
   - [ ] Buy the AI FDE course during a Udemy sale (needed from Week 2)
 - [ ] **Fri Dec 18 · Day 2:** data structures (tutorial ch. 5)
-  - [ ] Read ch. 5: lists, tuples, sets, dicts, comprehensions, looping techniques
+  - [x] Read ch. 5: lists, tuples, sets, dicts, comprehensions, looping techniques
   - [ ] Solve `python-basics/day02.py` until all checks pass
   - [ ] Do 5 Exercism Python exercises in the browser editor
   - [ ] Rewrite one of your JavaScript `map`/`filter`/`reduce` snippets as a comprehension
