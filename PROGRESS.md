@@ -18,7 +18,10 @@ Plan: Dec 17 – Feb 21. About 2 hrs on weekdays, 4 hrs on Saturday, light Sunda
   - [ ] Do 5 Exercism Python exercises in the browser editor
   - [ ] Rewrite one of your JavaScript `map`/`filter`/`reduce` snippets as a comprehension
   - [ ] Add to `python.md`: list vs tuple vs set vs dict, and 3 comprehension examples
-- [ ] **Sat Dec 19 · Day 3:** files, JSON, modules, errors, classes (ch. 6–9). Start Lab 01 in `labs/01-csv-cleaner/`
+- [ ] **Sat Dec 19 · Day 3:** files, JSON, modules, errors, classes (ch. 6–9)
+  - [ ] Read ch. 6–9 and the csv and argparse docs
+  - [x] Lab 01 started: `labs/01-csv-cleaner/` with messy `jobs.csv`, working `clean.py`, output `jobs.json`
+  - [x] `python.md`: imports, `__name__`, `with open(...)`, json load vs loads
 - [ ] **Sun Dec 20 · Day 4:** finish Lab 01 with 5 pytest tests passing. Send 5 job applications
 
 ## Week 1 · Python foundations, part 2, and first LLM calls (Dec 21–27)
@@ -35,7 +38,7 @@ Plan: Dec 17 – Feb 21. About 2 hrs on weekdays, 4 hrs on Saturday, light Sunda
 
 | Lab | Skill | Status |
 |---|---|---|
-| 01 | Python basics: CSV to JSON CLI | Not started |
+| 01 | Python basics: CSV to JSON CLI | In progress: cleaner works, tests next (Day 4) |
 | 02 | LLM calls and structured output | Not started |
 | 03 | FastAPI and streaming | Not started |
 | 04 | Evals | Not started |

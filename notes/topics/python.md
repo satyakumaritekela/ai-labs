@@ -88,6 +88,17 @@ My comprehension examples:
 2.
 3.
 
+## Modules, files, errors, classes (ch. 6–9)
+
+- A module is any `.py` file. `import json`, `from pathlib import Path`, `from cleaner import clean_row`. No `export`: everything top-level is importable.
+- Importing runs the whole file once. Code under `if __name__ == "__main__":` runs only when the file is started directly (`python file.py`), not when imported.
+- `with open(path, mode, encoding="utf-8") as f:` closes the file automatically, even on errors. Modes: `"r"` read (default), `"w"` write (erases), `"a"` append. Use `newline=""` for CSV.
+- `csv.DictReader(f)`: each row becomes a dict keyed by the header; every value is a string.
+- `json.load(f)` / `json.dump(obj, f)` work with files; `json.loads(s)` / `json.dumps(obj)` work with strings (s = string).
+- `try` / `except ValueError as e` / `raise ValueError("msg")` = `try` / `catch` / `throw`. Catch specific errors.
+- Classes: `__init__` is the constructor, `self` is `this` and is written explicitly, no `new`. `vars(obj)` gives the attributes as a dict.
+- `argparse`: positional args (`input`), options (`--out`), and `--help` for free.
+
 ## Gotchas
 
 - Mutable default args are shared across calls: use `def f(items=None):` then `items = items or []`.
