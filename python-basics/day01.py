@@ -1,25 +1,50 @@
 def fizzbuzz(n):
-    pass
+    result = []
+    for i in range(1, n + 1):
+        if i % 15 == 0:
+            result.append("FizzBuzz")
+        elif i % 3 == 0:
+            result.append("Fizz")
+        elif i % 5 == 0:
+            result.append("Buzz")
+        else:
+            result.append(i)
+    return result
 
 
 def is_palindrome(s):
-    pass
+    cleaned = "".join(s.lower().split())
+    return cleaned == cleaned[::-1]
 
 
 def count_vowels(s):
-    pass
+    return sum(1 for c in s.lower() if c in "aeiou")
 
 
 def fib(n):
-    pass
+    result = []
+    a, b = 0, 1
+    for _ in range(n):
+        result.append(a)
+        a, b = b, a + b
+    return result
 
 
 def classify(x):
-    pass
+    match x:
+        case 0:
+            return "zero"
+        case _ if x < 0:
+            return "negative"
+        case _ if x < 10:
+            return "small"
+        case _:
+            return "big"
 
 
 def greet(name, greeting="Hi", *, shout=False):
-    pass
+    message = f"{greeting}, {name}"
+    return message.upper() if shout else message
 
 
 if __name__ == "__main__":

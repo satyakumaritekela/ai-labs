@@ -1,41 +1,47 @@
+from collections import Counter, defaultdict
+
+
 def squares_of_evens(nums):
-    pass
+    return [n * n for n in nums if n % 2 == 0]
 
 
 def word_lengths(words):
-    pass
+    return {w: len(w) for w in words}
 
 
 def unique_sorted(items):
-    pass
+    return sorted(set(items))
 
 
 def invert(d):
-    pass
+    return {v: k for k, v in d.items()}
 
 
 def count_words(text):
-    pass
+    return dict(Counter(text.split()))
 
 
 def flatten(matrix):
-    pass
+    return [x for row in matrix for x in row]
 
 
 def transpose(matrix):
-    pass
+    return [list(col) for col in zip(*matrix)]
 
 
 def group_by_first_letter(words):
-    pass
+    groups = defaultdict(list)
+    for w in words:
+        groups[w[0]].append(w)
+    return dict(groups)
 
 
 def top_n(scores, n):
-    pass
+    return sorted(scores.items(), key=lambda kv: kv[1], reverse=True)[:n]
 
 
 def merge_inventories(a, b):
-    pass
+    return {k: a.get(k, 0) + b.get(k, 0) for k in a | b}
 
 
 if __name__ == "__main__":
