@@ -55,6 +55,39 @@ uv add httpx           # like npm install
 | No return | `undefined` | `None` |
 | Comments | `//` | `#`, docstrings `"""…"""` |
 
+## Data structures (ch. 5)
+
+| Type | Syntax | Mutable | Ordered | Duplicates | Use when | JS closest |
+|---|---|---|---|---|---|---|
+| list | `[1, 2]` | yes | yes | yes | ordered collection you change | Array |
+| tuple | `(1, 2)` | no | yes | yes | fixed record, dict key, multiple return values | readonly tuple |
+| set | `{1, 2}` | yes | no | no | membership tests, dedupe, set math | Set |
+| dict | `{"a": 1}` | yes | insertion | unique keys | lookup by key, JSON objects | Object / Map |
+
+- Empty set is `set()`; `{}` is an empty dict.
+- `x in my_set` and `key in my_dict` are O(1); `x in my_list` is O(n).
+- Set math: `a | b`, `a & b`, `a - b`, `a ^ b`.
+- `d.get(k, default)`, `d.items()`, `d.keys()`, `d.values()`, `d.setdefault(k, [])`.
+- `from collections import Counter, defaultdict, deque` for counting, grouping and queues.
+
+| JavaScript | Python comprehension |
+|---|---|
+| `nums.map(n => n * 2)` | `[n * 2 for n in nums]` |
+| `nums.filter(n => n > 0)` | `[n for n in nums if n > 0]` |
+| `Object.fromEntries(ws.map(w => [w, w.length]))` | `{w: len(w) for w in ws}` |
+| `new Set(nums.map(n => n % 3))` | `{n % 3 for n in nums}` |
+| `nums.reduce((a, b) => a + b, 0)` | `sum(nums)` |
+| `arr.flat()` | `[x for row in m for x in row]` |
+| `arr.some(...)` / `arr.every(...)` | `any(...)` / `all(...)` |
+
+Looping techniques: `enumerate(xs)`, `zip(a, b)`, `d.items()`, `sorted(xs, key=..., reverse=True)`, `reversed(xs)`.
+
+My comprehension examples:
+
+1.
+2.
+3.
+
 ## Gotchas
 
 - Mutable default args are shared across calls: use `def f(items=None):` then `items = items or []`.

@@ -4,15 +4,16 @@ My public log of learning AI engineering, coming from 6+ years of full-stack Typ
 
 ## Run it in the browser
 
-Open the repo on GitHub, then go to **Code → Codespaces → Create codespace on main**. The dev container comes with Python 3.12 and uv, and you run code with `uv run python labs/day01-python-basics/main.py`.
+Open the repo on GitHub, then go to **Code → Codespaces → Create codespace on main**. The dev container comes with Python 3.12 and uv, and you run code with `uv run python python-basics/day01.py`.
 
 ## Layout
 
 ```
 ai-labs/
+├── PROGRESS.md        # day-by-day checklist
 ├── notes/
-│   ├── topics/    # python.md, llm-basics.md, rag.md, agents.md …
-│   └── daily/     # 2026-12-18.md …
-└── labs/
-    └── day01-python-basics/
+│   ├── topics/        # python.md, llm-basics.md, rag.md, agents.md …
+│   └── daily/         # 2026-12-18.md …
+├── python-basics/     # day01.py, day02.py … practice with built-in checks
+└── labs/              # 01-csv-cleaner/, 02-job-parser/ …
 ```
