@@ -12,7 +12,7 @@ Open the repo on GitHub, then go to **Code → Codespaces → Create codespace o
 ai-labs/
 ├── PROGRESS.md        # day-by-day checklist
 ├── notes/
-│   ├── resources/     # ai-engineering-guide.md: curated tracks, repos, checkpoints
+│   ├── resources/     # ai-engineering-guide.md, buildlifeandai-roadmap.md
 │   ├── topics/        # python.md, llm-basics.md, rag.md, agents.md …
 │   └── daily/         # 2026-12-18.md …
 ├── python-basics/     # day01.py, day02.py … practice with built-in checks

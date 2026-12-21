@@ -2,7 +2,7 @@
 
 Plan: Dec 17 – Feb 21. About 2 hrs on weekdays, 4 hrs on Saturday, light Sunday. If a day slips, move it rather than doubling up.
 
-⭐ = added from the *How to Break Into AI Engineering 2026* guide, full notes in [`notes/resources/ai-engineering-guide.md`](notes/resources/ai-engineering-guide.md) · 🎯 = checkpoint to pass before moving on
+⭐ = added from the *How to Break Into AI Engineering 2026* guide, full notes in [`notes/resources/ai-engineering-guide.md`](notes/resources/ai-engineering-guide.md) · 🔷 = added from the BuildLifeandAI 12-week roadmap, notes in [`notes/resources/buildlifeandai-roadmap.md`](notes/resources/buildlifeandai-roadmap.md) · 🎯 = checkpoint to pass before moving on
 
 > ⭐ **Rules from the guide:** build in a script before any infrastructure · design for varying LLM output · prompts and evals are tied to the model you chose · build on raw APIs before frameworks · **start interviewing in Week 3, don't wait**
 >
@@ -35,6 +35,7 @@ Plan: Dec 17 – Feb 21. About 2 hrs on weekdays, 4 hrs on Saturday, light Sunda
 - [ ] **Mon Dec 21:** type hints, dataclasses, Pydantic models. 5 Exercism exercises
 - [ ] **Tue Dec 22:** async/await and httpx. Call an LLM through OpenRouter from Python
   - [ ] ⭐ Anthropic API quickstart, then the prompt engineering block, part 1: [DAIR.AI guide](https://www.promptingguide.ai): zero-shot, few-shot, structured outputs
+  - [ ] 🔷 First learn tokens, context windows, temperature and cost per token
 - [ ] **Wed Dec 23:** Lab 02: job-post parser with structured output
   - [ ] ⭐ Add few-shot examples; compare results with and without them
 - [ ] **Thu Dec 24:** light day: Namaste AI Season 5, first episodes
@@ -71,9 +72,11 @@ Plan: Dec 17 – Feb 21. About 2 hrs on weekdays, 4 hrs on Saturday, light Sunda
 ## Week 4 · RAG and stateful agents (Jan 11–17)
 
 - [ ] **Mon Jan 11:** FDE W2 D2: agentic RAG, retrieval evals, Qdrant memory over MCP
+  - [ ] 🔷 30-minute embeddings warm-up first: semantic search with SentenceTransformers + FAISS, cosine similarity by hand, how ANN indexes (HNSW) work
 - [ ] **Tue Jan 12:** Namaste AI Season 4, episodes 9–13 (hybrid search). Lab 05, kept minimal: get hybrid search working, no UI polish
   - [ ] ⭐ [RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) `all_rag_techniques/` in order: `simple_rag` → `fusion_retrieval` → `semantic_chunking` → `reliable_rag`
   - [ ] ⭐ 🎯 Answer one question that needs **two documents**, grounded; run RAGAS on 10 queries and **diagnose the worst one** (retrieval, generation or chunking)
+  - [ ] 🔷 Add cross-encoder reranking and metadata filters
 - [ ] **Wed Jan 13:** FDE W2 D3: LangGraph checkpoints and human-in-the-loop. Lab 07
   - [ ] ⭐ [LangChain Academy](https://academy.langchain.com) LangGraph course; 🎯 2 tools + a planning step + recovery from a failed tool call
 - [ ] **Thu Jan 14:** buffer day: catch up or rest. Optional: Scaler module 6
@@ -86,6 +89,7 @@ Plan: Dec 17 – Feb 21. About 2 hrs on weekdays, 4 hrs on Saturday, light Sunda
 - [ ] **Mon Jan 18:** FDE W3 D1: agent lifecycle, use-case priority, governance, client role play. FDE option: Lab 09 write-up 1
 - [ ] **Tue Jan 19:** FDE W3 D2: security, prompt injection, guardrails. Lab 08
   - [ ] ⭐ Read the full [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/), then attack Lab 05 with [deepteam](https://github.com/confident-ai/deepteam) ([PyRIT](https://github.com/Azure/PyRIT) as an alternative)
+  - [ ] 🔷 Least-privilege permissions for each agent tool; confirm before destructive actions
 - [ ] **Wed Jan 20:** FDE W3 D3
 - [ ] **Thu Jan 21:** FDE W3 D4
 - [ ] **Fri Jan 22:** FDE W3 D5. Start the course capstone
@@ -105,6 +109,7 @@ Plan: Dec 17 – Feb 21. About 2 hrs on weekdays, 4 hrs on Saturday, light Sunda
 ## Week 7 · Project 1: production and ship (Feb 1–7)
 
 - [ ] **Mon Feb 1:** Langfuse tracing on every run; log cost and latency per audit
+  - [ ] 🔷 Version prompts in Langfuse so each trace links to a prompt version
 - [ ] **Tue Feb 2:** evals in CI, so a prompt change can't silently lower the score
 - [ ] **Wed Feb 3:** red-team day: prompt injection through a crawled page; fix what breaks
   - [ ] ⭐ Rerun the deepteam attacks against the agent
@@ -142,10 +147,10 @@ Plan: Dec 17 – Feb 21. About 2 hrs on weekdays, 4 hrs on Saturday, light Sunda
 | 02 | LLM calls and structured output | Job-post parser returning a Pydantic model, retries on bad JSON; ⭐ few-shot vs no examples compared | Works on 10 real posts | 1 | Not started |
 | 03 | FastAPI service | Job-tracker API grown over 6 FastAPI sessions: Pydantic, async, auth, Postgres, streaming LLM endpoint, tests, Docker | Tests pass in CI and it runs in Docker | 1–5 | Not started |
 | 04 | Evals | 30 hand-labelled posts; pass/fail checks for Lab 02; 2 models on accuracy and cost; ⭐ checks in DeepEval | Results table in the README | 3 | Not started |
-| 05 | RAG | "Ask the docs" over the MCP spec with hybrid search and cited answers; ⭐ RAG_Techniques order | Retrieval hit rate on 20 questions; ⭐ 2-document question grounded; RAGAS on 10 queries, worst one diagnosed | 4 | Not started |
+| 05 | RAG | "Ask the docs" over the MCP spec with hybrid search and cited answers; ⭐ RAG_Techniques order; 🔷 cross-encoder reranking and metadata filters | Retrieval hit rate on 20 questions; ⭐ 2-document question grounded; RAGAS on 10 queries, worst one diagnosed | 4 | Not started |
 | 06 | MCP server | Built inside Project 1 on Jan 26: robots.txt and sitemap checks, used from Claude Code or Cursor | Claude can call all the tools | 6 | Not started |
 | 07 | LangGraph human-in-the-loop | Refund-approval workflow that pauses for a human, survives a restart and resumes | Kill-and-resume works; ⭐ recovers from a failed tool call | 4 | Not started |
-| 08 | Security | 15 prompt-injection attacks against Lab 05, plus fixes; ⭐ attacks from deepteam, mapped to OWASP Top 10 | Before-and-after pass rate in the README | 5 | Not started |
+| 08 | Security | 15 prompt-injection attacks against Lab 05, plus fixes; ⭐ attacks from deepteam, mapped to OWASP Top 10; 🔷 least-privilege tool permissions | Before-and-after pass rate in the README | 5 | Not started |
 | 09 | FDE option: decomposition | One-page write-ups of a vague client problem: parts, first slice, risks | 3 write-ups | 5–9 | Not started |
 
 ## ⏭️ Deferred until after I'm hired (from the guide)
