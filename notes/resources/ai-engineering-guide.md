@@ -150,25 +150,25 @@ The guide assumes 6 months. I'm compressing it to about 9 weeks, so Track 4 wait
 ### Phase A · "Make an LLM do something useful" (guide months 1–2 → my Weeks 1–4)
 - [ ] First API call: Anthropic or OpenAI quickstart (**Dec 22**)
 - [ ] ⭐ **A full block on prompt engineering** with the DAIR.AI guide: few-shot, chain-of-thought, structured outputs (**Dec 22–24**, see `PROGRESS.md`)
-- [ ] RAG **without frameworks**: chunk, embed, store, retrieve, generate (RAG_Techniques, OpenAI cookbook, pgvector or Qdrant) (**Lab 05**)
+- [ ] RAG **without frameworks**: chunk, embed, store, retrieve, generate (RAG_Techniques, OpenAI cookbook, pgvector or Qdrant) (**Lab 05, Jan 12**)
 - [ ] Optional: Raschka ch. 3–5 and mlabonne's LLM Engineer track
 - 🎯 **Guide checkpoint:** a bot that answers questions about real docs with embeddings and Claude. Answers must be grounded, not hallucinated. Mine is Lab 05 ("ask the docs" over the MCP spec).
 
 ### Phase B · "Make it production-grade" (guide months 3–4 → my Weeks 2–5)
-- [ ] Agent primitives: Anthropic tool use docs or OpenAI function calling (**FDE W1**)
+- [ ] Agent primitives: Anthropic tool use docs or OpenAI function calling (**FDE W1, Dec 28**)
 - [ ] anthropics/courses tool-use course; panaversity; HF agents course; LangChain Academy (LangGraph)
 - [ ] Build agent loops directly against the API before using frameworks
 - [ ] ⭐ Evals: RAGAS on the RAG lab first, then DeepEval as agents get added (**Labs 04–05**)
-- 🎯 **Guide checkpoint:** a **support ticket router**: reads a ticket, classifies urgency, pulls docs through RAG, drafts a reply, and shows **eval scores**. ⭐ Added as a capstone option in `PROGRESS.md`.
+- 🎯 **Guide checkpoint:** a **support ticket router** with eval scores. My Project 1 (AEO audit agent: MCP tools, LangGraph, structured report, 20-site eval set) meets the same bar, so no extra project.
 - Extra references: [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) (hybrid retrieval, agentic RAG, Langfuse)
 - ⭐ **Start interviewing in this phase. Don't wait for the end.**
 
 ### Phase C · "Ship it" (guide months 5–6 → my Weeks 6–9)
-- [ ] Deploy an AI feature that real people use, with a URL
+- [ ] Deploy an AI feature that real people use, with a URL (Projects 1 and 2, Weeks 6–8)
 - [ ] Hosted API path: ⭐ Langfuse or Helicone for observability, ⭐ **prompt caching** to cut cost, latency profiling of the pipeline
 - [ ] Reference projects: [anthropics/anthropic-quickstarts](https://github.com/anthropics/anthropic-quickstarts)
 - [ ] ⭐ Security before shipping: PyRIT and deepteam (**Lab 08**)
-- [ ] ⭐ Build one real take-home from [alexeygrigorev/ai-engineering-field-guide](https://github.com/alexeygrigorev/ai-engineering-field-guide) as a portfolio project (**Lab 10**)
+- [ ] ⭐ Browse the take-homes in [alexeygrigorev/ai-engineering-field-guide](https://github.com/alexeygrigorev/ai-engineering-field-guide) and shape Project 2 like a real one (**Feb 8**)
 - 🎯 **Guide checkpoint:** a deployed system real people use. A URL, not a certificate.
 
 ---
