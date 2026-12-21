@@ -1,6 +1,6 @@
 # BuildLifeandAI 12-week AI engineer roadmap: evaluation
 
-Source: the free BuildLifeandAI roadmap (buildlifeandai-course.saigayatri69.chatgpt.site), behind an email sign-up. It names no author, has no update date, and lists topics only, with no resources. 🔷 marks what was added to my plan.
+Source: the free BuildLifeandAI roadmap by Gayatri, an enterprise AI engineer. Videos: [YouTube channel](https://www.youtube.com/@BuildLifeandAI) · [intro video](https://www.youtube.com/watch?v=DnNw0DnJK0k) · [course site](https://buildlifeandai-course.saigayatri69.chatgpt.site/course) (email sign-up). The outline lists topics only, with no outside resources. 🔷 marks what was added to my plan.
 
 **Verdict:** a sound outline, in the same order as my plan, but thinner. My plan already has the courses, repos, checkpoints and two projects. It added 5 small gaps.
 
@@ -18,3 +18,22 @@ Source: the free BuildLifeandAI roadmap (buildlifeandai-course.saigayatri69.chat
 | 10 | Traces, versions, latency, token cost, monitoring | Langfuse (Feb 1), prompt caching (Feb 11) | 🔷 Prompt versioning in Langfuse (Feb 1) |
 | 11 | Docker, env config, auth, CI/CD | FastAPI sessions 3 and 6, Project 1 deploy | none |
 | 12 | Capstone and portfolio | Projects 1 and 2, Week 9 | none |
+
+## Videos by date
+
+As of Dec 20, 2026 only Weeks 03 and 04 are out; the creator says all 12 will be out by the end of January 2027. Watch a video on its date if it's out; if it comes out after its date, watch it later as a refresher.
+
+| Roadmap video | Plan date | Out as of Dec 20 |
+|---|---|---|
+| Week 01 AI engineering foundations | Dec 22 | Not yet |
+| Week 02 Python, APIs and prompting | Dec 22–23 | Not yet |
+| Week 07 Tool calling and agents | Dec 28 | Not yet |
+| Week 09 Evaluation and testing | Jan 8–9 | Not yet |
+| Week 03 Embeddings and semantic search | Jan 11 | Yes |
+| Week 04 RAG | Jan 12 | Yes |
+| Week 05 Improving RAG | Jan 12, or the Jan 14 buffer day | Not yet |
+| Week 08 Agentic workflows | Jan 13 | Not yet |
+| Week 06 AI application APIs | Jan 17 | Not yet |
+| Week 11 Deployment and operations | Jan 24 and Feb 4 | Not yet |
+| Week 10 LLMOps and observability | Feb 1 | Not yet |
+| Week 12 Capstone and portfolio | Jan 25 onward, with Project 1 | Not yet |

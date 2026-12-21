@@ -73,10 +73,12 @@ Plan: Dec 17 – Feb 21. About 2 hrs on weekdays, 4 hrs on Saturday, light Sunda
 
 - [ ] **Mon Jan 11:** FDE W2 D2: agentic RAG, retrieval evals, Qdrant memory over MCP
   - [ ] 🔷 30-minute embeddings warm-up first: semantic search with SentenceTransformers + FAISS, cosine similarity by hand, how ANN indexes (HNSW) work
+  - [ ] 🔷 Watch the BuildLifeandAI **Week 03** video and code along (out now)
 - [ ] **Tue Jan 12:** Namaste AI Season 4, episodes 9–13 (hybrid search). Lab 05, kept minimal: get hybrid search working, no UI polish
   - [ ] ⭐ [RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) `all_rag_techniques/` in order: `simple_rag` → `fusion_retrieval` → `semantic_chunking` → `reliable_rag`
   - [ ] ⭐ 🎯 Answer one question that needs **two documents**, grounded; run RAGAS on 10 queries and **diagnose the worst one** (retrieval, generation or chunking)
   - [ ] 🔷 Add cross-encoder reranking and metadata filters
+  - [ ] 🔷 Watch the BuildLifeandAI **Week 04** video (out now), and Week 05 once released
 - [ ] **Wed Jan 13:** FDE W2 D3: LangGraph checkpoints and human-in-the-loop. Lab 07
   - [ ] ⭐ [LangChain Academy](https://academy.langchain.com) LangGraph course; 🎯 2 tools + a planning step + recovery from a failed tool call
 - [ ] **Thu Jan 14:** buffer day: catch up or rest. Optional: Scaler module 6
